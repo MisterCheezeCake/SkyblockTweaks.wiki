@@ -6,6 +6,7 @@ The following are the Minecraft versions which are currently supported and we re
 |-----------------|
 |1.21.1           | 
 |1.21.4           |
+|1.21.5           |
 
 # Version End of Life
 
