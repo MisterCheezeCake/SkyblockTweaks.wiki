@@ -1,6 +1,6 @@
 # Downloading the mod
 
-Below are guides on how to download the mod on various different launcher platforms. Use of [Modrinth App](https://modrinth.com/app)or [Prism Launcher](https://prismlauncher.org/) are strongly recommended over the official launcher.
+Below are guides on how to download the mod on various different launcher platforms. Use of [Modrinth App](https://modrinth.com/app) or [Prism Launcher](https://prismlauncher.org/) are strongly recommended over the official launcher.
 
 ## Official Launcher
 
