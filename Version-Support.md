@@ -4,7 +4,6 @@ The following are the Minecraft versions which are currently supported and we re
 
 |Minecraft Version|
 |-----------------|
-|1.21.1           | 
 |1.21.4           |
 |1.21.5           |
 
@@ -15,3 +14,4 @@ SkyblockTweaks supports multiple Minecraft versions, but there comes a time when
 |Minecraft Version|Final Mod Version|
 |-----------------|-----------------|
 |1.21.3           | 0.1.0-Alpha.11  |
+|1.21.1           | 0.1.0-Alpha.14  |
